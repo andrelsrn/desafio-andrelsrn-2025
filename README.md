@@ -22,12 +22,12 @@ Acredito que um bom código é aquele que qualquer pessoa pode executar e valida
 
 1.  **Clone este repositório:**
     ```bash
-    git clone [https://github.com/](https://github.com/)[andrelsrn]/[nome-repositorio].git
+    git clone https://github.com/andrelsrn/desafio-andrelsrn-2025.git
     ```
 
 2.  **Entre na pasta do projeto:**
     ```bash
-    cd [nome-repositorio]
+    cd desafio-andrelsrn-2025
     ```
 
 3.  **Instale as dependências:**
